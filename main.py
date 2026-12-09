@@ -1,4 +1,4 @@
-from pyscript import document
+from pyscript import display, document
 
 def candidate_checker(e):
     club_members = ['Mia Padillo', 'Jade Saquido', 'Athena Silva', 'Ninah Lim', 'Kaitlyn Garilao', 'Sage Aguinaldo', 'Olivia Lopez', 'Maverice Catisag', 'Kate Dela Calzada', 'Constance Magday']
@@ -13,7 +13,6 @@ def candidate_checker(e):
 
     document.getElementById('result').innerHTML =messages[member_checker]
 
-from pyscript import display, document
 non_metals = {element1:H, element2:C, element3:N, Element4:O, element5:P, element6:S, element7:Se, element8:F, element9:Cl, element10:Br, element11:I, element12:At, element13:Ts, element14:He, element15:Ne, element16:Ar, element17:Kr, element18:Xe, element19:Rn, element2:Og}
 def element_checker(e):
 document.getElementById('result').innerHTML = " "
