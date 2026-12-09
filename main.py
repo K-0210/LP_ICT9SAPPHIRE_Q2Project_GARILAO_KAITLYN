@@ -17,79 +17,26 @@ def candidate_checker(e):
 from pyscript import display, document
 
 non_metals = {
-    "Hydrogen": ("H", 1, 1.008),
-    "Carbon": ("C", 6, 12.011),
-    "Nitrogen": ("N", 7, 14.007),
-    "Oxygen": ("O", 8, 15.999),
-    "Phosphorus": ("P", 15, 30.974),
-    "Sulfur": ("S", 16, 32.06),
-    "Selenium": ("Se", 34, 78.971),
-    "Fluorine": ("F", 9, 18.998),
-    "Chlorine": ("Cl", 17, 35.45),
-    "Bromine": ("Br", 35, 79.904),
-    "Iodine": ("I", 53, 126.904),
-    "Astatine": ("At", 85, 210),
-    "Tennessine": ("Ts", 117, 294),
-    "Helium": ("He", 2, 4.0026),
-    "Neon": ("Ne", 10, 20.180),
-    "Argon": ("Ar", 18, 39.948),
-    "Krypton": ("Kr", 36, 83.798),
-    "Xenon": ("Xe", 54, 131.293),
-    "Radon": ("Rn", 86, 222),
-    "Oganesson": ("Og", 118, 294)
-}
-
-
-from pyscript import display, document
-
-non_metals = {
-    "Hydrogen": ("H", 1, 1.008),
-    "Carbon": ("C", 6, 12.011),
-    "Nitrogen": ("N", 7, 14.007),
-    "Oxygen": ("O", 8, 15.999),
-    "Phosphorus": ("P", 15, 30.974),
-    "Sulfur": ("S", 16, 32.06),
-    "Selenium": ("Se", 34, 78.971),
-    "Fluorine": ("F", 9, 18.998),
-    "Chlorine": ("Cl", 17, 35.45),
-    "Bromine": ("Br", 35, 79.904),
-    "Iodine": ("I", 53, 126.904),
-    "Astatine": ("At", 85, 210),
-    "Tennessine": ("Ts", 117, 294),
-    "Helium": ("He", 2, 4.0026),
-    "Neon": ("Ne", 10, 20.180),
-    "Argon": ("Ar", 18, 39.948),
-    "Krypton": ("Kr", 36, 83.798),
-    "Xenon": ("Xe", 54, 131.293),
-    "Radon": ("Rn", 86, 222),
-    "Oganesson": ("Og", 118, 294)
-}
-
-
-
-from pyscript import display, document
-
-non_metals = {
-    "Hydrogen": ("H", 1, 1.008),
-    "Carbon": ("C", 6, 12.011),
-    "Nitrogen": ("N", 7, 14.007),
-    "Oxygen": ("O", 8, 15.999),
-    "Phosphorus": ("P", 15, 30.974),
-    "Sulfur": ("S", 16, 32.06),
-    "Selenium": ("Se", 34, 78.971),
-    "Fluorine": ("F", 9, 18.998),
-    "Chlorine": ("Cl", 17, 35.45),
-    "Bromine": ("Br", 35, 79.904),
-    "Iodine": ("I", 53, 126.904),
-    "Astatine": ("At", 85, 210),
-    "Tennessine": ("Ts", 117, 294),
-    "Helium": ("He", 2, 4.0026),
-    "Neon": ("Ne", 10, 20.180),
-    "Argon": ("Ar", 18, 39.948),
-    "Krypton": ("Kr", 36, 83.798),
-    "Xenon": ("Xe", 54, 131.293),
-    "Radon": ("Rn", 86, 222),
-    "Oganesson": ("Og", 118, 294)
+    "H": ("Hydrogen", 1, 1.008),
+    "C": ("Carbon", 6, 12.011),
+    "N": ("Nitrogen", 7, 14.007),
+    "O": ("Oxygen", 8, 15.999),
+    "P": ("Phosphorus", 15, 30.974),
+    "S": ("Sulfur", 16, 32.06),
+    "Se": ("Selenium", 34, 78.971),
+    "F": ("Fluorine", 9, 18.998),
+    "Cl": ("Chlorine", 17, 35.45),
+    "Br": ("Bromine", 35, 79.904),
+    "I": ("Iodine", 53, 126.904),
+    "At": ("Astatine", 85, 210),
+    "Ts": ("Tennessine", 117, 294),
+    "He": ("Helium", 2, 4.0026),
+    "Ne": ("Neon", 10, 20.180),
+    "Ar": ("Argon", 18, 39.948),
+    "Kr": ("Krypton", 36, 83.798),
+    "Xe": ("Xenon", 54, 131.293),
+    "Rn": ("Radon", 86, 222),
+    "Og": ("Oganesson", 118, 294)
 }
 
 def element_checker(e):
