@@ -13,17 +13,96 @@ def candidate_checker(e):
 
     document.getElementById('result').innerHTML =messages[member_checker]
 
-non_metals = {element1:H, element2:C, element3:N, Element4:O, element5:P, element6:S, element7:Se, element8:F, element9:Cl, element10:Br, element11:I, element12:At, element13:Ts, element14:He, element15:Ne, element16:Ar, element17:Kr, element18:Xe, element19:Rn, element2:Og}
+
+from pyscript import display, document
+
+non_metals = {
+    "Hydrogen": ("H", 1, 1.008),
+    "Carbon": ("C", 6, 12.011),
+    "Nitrogen": ("N", 7, 14.007),
+    "Oxygen": ("O", 8, 15.999),
+    "Phosphorus": ("P", 15, 30.974),
+    "Sulfur": ("S", 16, 32.06),
+    "Selenium": ("Se", 34, 78.971),
+    "Fluorine": ("F", 9, 18.998),
+    "Chlorine": ("Cl", 17, 35.45),
+    "Bromine": ("Br", 35, 79.904),
+    "Iodine": ("I", 53, 126.904),
+    "Astatine": ("At", 85, 210),
+    "Tennessine": ("Ts", 117, 294),
+    "Helium": ("He", 2, 4.0026),
+    "Neon": ("Ne", 10, 20.180),
+    "Argon": ("Ar", 18, 39.948),
+    "Krypton": ("Kr", 36, 83.798),
+    "Xenon": ("Xe", 54, 131.293),
+    "Radon": ("Rn", 86, 222),
+    "Oganesson": ("Og", 118, 294)
+}
+
+
+from pyscript import display, document
+
+non_metals = {
+    "Hydrogen": ("H", 1, 1.008),
+    "Carbon": ("C", 6, 12.011),
+    "Nitrogen": ("N", 7, 14.007),
+    "Oxygen": ("O", 8, 15.999),
+    "Phosphorus": ("P", 15, 30.974),
+    "Sulfur": ("S", 16, 32.06),
+    "Selenium": ("Se", 34, 78.971),
+    "Fluorine": ("F", 9, 18.998),
+    "Chlorine": ("Cl", 17, 35.45),
+    "Bromine": ("Br", 35, 79.904),
+    "Iodine": ("I", 53, 126.904),
+    "Astatine": ("At", 85, 210),
+    "Tennessine": ("Ts", 117, 294),
+    "Helium": ("He", 2, 4.0026),
+    "Neon": ("Ne", 10, 20.180),
+    "Argon": ("Ar", 18, 39.948),
+    "Krypton": ("Kr", 36, 83.798),
+    "Xenon": ("Xe", 54, 131.293),
+    "Radon": ("Rn", 86, 222),
+    "Oganesson": ("Og", 118, 294)
+}
+
+
+
+from pyscript import display, document
+
+non_metals = {
+    "Hydrogen": ("H", 1, 1.008),
+    "Carbon": ("C", 6, 12.011),
+    "Nitrogen": ("N", 7, 14.007),
+    "Oxygen": ("O", 8, 15.999),
+    "Phosphorus": ("P", 15, 30.974),
+    "Sulfur": ("S", 16, 32.06),
+    "Selenium": ("Se", 34, 78.971),
+    "Fluorine": ("F", 9, 18.998),
+    "Chlorine": ("Cl", 17, 35.45),
+    "Bromine": ("Br", 35, 79.904),
+    "Iodine": ("I", 53, 126.904),
+    "Astatine": ("At", 85, 210),
+    "Tennessine": ("Ts", 117, 294),
+    "Helium": ("He", 2, 4.0026),
+    "Neon": ("Ne", 10, 20.180),
+    "Argon": ("Ar", 18, 39.948),
+    "Krypton": ("Kr", 36, 83.798),
+    "Xenon": ("Xe", 54, 131.293),
+    "Radon": ("Rn", 86, 222),
+    "Oganesson": ("Og", 118, 294)
+}
+
 def element_checker(e):
     document.getElementById('result').innerHTML = " "
     element1 = document.getElementById('element_name').value.strip().title()
     # Using .get() - no if statement
     result = non_metals.get(
-    element1,
-    ("Element not found", "-", "-")
+        element1,
+        ("Element not found", "-", "-")
     )
     document.getElementById('result').innerHTML = f"""
     <b>Symbol:</b> {element1}<br>
     <b>Element:</b> {result[0]}<br>
     <b>Atomic Number:</b> {result[1]}<br>
-    <b>
+    <b>Atomic Mass:</b> {result[2]}
+    """
