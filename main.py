@@ -15,15 +15,15 @@ def candidate_checker(e):
 
 non_metals = {element1:H, element2:C, element3:N, Element4:O, element5:P, element6:S, element7:Se, element8:F, element9:Cl, element10:Br, element11:I, element12:At, element13:Ts, element14:He, element15:Ne, element16:Ar, element17:Kr, element18:Xe, element19:Rn, element2:Og}
 def element_checker(e):
-document.getElementById('result').innerHTML = " "
-element1 = document.getElementById('element_name').value.strip().title()
-# Using .get() - no if statement
-result = non_metals.get(
-element1,
-("Element not found", "-", "-")
-)
-document.getElementById('result').innerHTML = f"""
-<b>Symbol:</b> {element1}<br>
-<b>Element:</b> {result[0]}<br>
-<b>Atomic Number:</b> {result[1]}<br>
-<b>
+    document.getElementById('result').innerHTML = " "
+    element1 = document.getElementById('element_name').value.strip().title()
+    # Using .get() - no if statement
+    result = non_metals.get(
+    element1,
+    ("Element not found", "-", "-")
+    )
+    document.getElementById('result').innerHTML = f"""
+    <b>Symbol:</b> {element1}<br>
+    <b>Element:</b> {result[0]}<br>
+    <b>Atomic Number:</b> {result[1]}<br>
+    <b>
